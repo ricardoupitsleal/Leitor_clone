@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.leitor_clone.twa",
+        "sha256_cert_fingerprints": ["D3:FB:7D:88:DE:4F:86:6F:8C:BF:E9:7D:95:D8:DB:D3:96:55:A9:ED:25:DC:EA:A1:3B:7E:D8:FE:12:77:5C:C2"]
+      }
+    }]
