@@ -12,7 +12,7 @@ export const PACOTES_CREDITOS: Record<string, PacoteCredito> = {
     id: 'leitor',
     nome: 'Pacote Leitor (10.000 caracteres)',
     creditos: 10000,
-    precoBRL: 19.90,
+    precoBRL: 1.00,
     reservaElevenLabsBRL: 10.00,
     lucroAppBRL: 9.90,
   },
