@@ -1,0 +1,27 @@
+import type { MetadataRoute } from 'next';
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: 'Leitor com IA',
+    short_name: 'Leitor IA',
+    description: 'Leitura de livros com IA e vozes realistas',
+    start_url: '/',
+    display: 'standalone',
+    background_color: '#0a0a0a',
+    theme_color: '#0a0a0a',
+    icons: [
+      {
+        src: '/icon.jpg',
+        sizes: '1024x1024',
+        type: 'image/jpeg',
+        purpose: 'any',
+      },
+      {
+        src: '/icon.jpg',
+        sizes: '512x512',
+        type: 'image/jpeg',
+        purpose: 'maskable',
+      },
+    ],
+  };
+}
